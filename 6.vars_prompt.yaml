@@ -1,0 +1,17 @@
+- name: Promt
+  hosts: local
+  connection: local
+
+  vars_promt:
+   - name: username
+     promt: Please enter your name
+     Private: false
+
+   -  name: Password
+      promt: please enter password for {{ username }}
+      private: true
+
+  tasks:
+   - name: print vars from promt
+     ansible.builtin.debug:
+     msg: "username name is {{ username }}, password is {{ password }}"
