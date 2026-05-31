@@ -1,0 +1,43 @@
+{
+    "students": [
+        {
+             "firstName" : "Kiranmai" ,
+             "dob" : "13-08-1987" ,
+
+             "address" :[
+                {
+                    "type" : "Permanent address",
+                    "flatnumber" : 104,
+                    "street" : "Varthur",
+                    "city" : "Bangalore"
+                },
+                {
+                     "type" : "Current address",
+                    "flatnumber" : 104,
+                    "street" : "Varthur",
+                    "city" : "Bangalore"
+                }
+            ]    
+        },
+        {
+             "firstName" : "Kiranmai",
+             "dob" : "13-08-1987",
+
+             "address" : [
+                {
+                    "type" : "Permanent address",
+                    "flatnumber" : 104,
+                    "street" : "Varthur",
+                    "city" : "Bangalore"
+                },
+                {
+                     "type" : "Current address",
+                    "flatnumber" : 104,
+                    "street" : "Varthur",
+                    "city" : "Bangalore"
+                }
+            ]
+        }
+
+    ]
+}

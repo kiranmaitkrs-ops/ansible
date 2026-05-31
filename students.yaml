@@ -1,0 +1,19 @@
+- name: "kiranmai"
+  DOB: "13-08-1987"
+  address:
+   - type: Permanent address
+     Strret: Varthur
+     City: Bangalore
+   - type: current address
+     Strret: Varthur
+     City: Bangalore
+    
+- name: "Ram"
+  DOB: "15-05-1987"
+  address:
+   - type: Permanent address
+     Strret: Varthur
+     City: Bangalore
+   - type: current address
+     Strret: Varthur
+     City: Bangalore

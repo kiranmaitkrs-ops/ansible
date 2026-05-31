@@ -1,0 +1,32 @@
+<students>
+    <student>
+       <FirstName>Kiranmai</FirstName>
+       <DOB>13-08-1987</DOB>
+       <Email>Kiranmai.tkrs@gmail.com</Email>
+       <Addresses>
+           <PermAddress>
+               <FlatNumber>G09</FlatNumber>
+               <Street>Varthur </Street>
+           </PermAddress>
+           <CurrentAddress>
+               <FlatNumber>G09</FlatNumber>
+               <Street>Varthur </Street>
+           </CurrentAddress>
+       </Addresses>
+    </student>
+     <student>
+       <FirstName>Ram</FirstName>
+       <DOB>15-05-1987</DOB>
+       <Email>Kiranmai.tkrs@gmail.com</Email>
+       <Addresses>
+           <PermAddress>
+               <FlatNumber>G09</FlatNumber>
+               <Street>Varthur </Street>
+           </PermAddress>
+           <CurrentAddress>
+               <FlatNumber>G09</FlatNumber>
+               <Street>Varthur </Street>
+           </CurrentAddress>
+       </Addresses>
+    </student>
+</students>
